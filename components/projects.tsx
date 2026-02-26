@@ -3,22 +3,23 @@ export default function Projects() {
     {
       title: 'Fitness-Microservices',
       github: 'https://github.com/aryaprzz1/fitness-microservices',
-      live: '#',
-      youtube: '#',
+      live: 'https://youtu.be/7uxNm4j-1Rk',
+      youtube: 'https://youtu.be/7uxNm4j-1Rk',
       highlights: [
         'Spring Boot microservices with Spring Cloud, Eureka service discovery, and API Gateway',
         'Spring Security & Keycloak integration (OAuth2 / OpenID Connect) with JWT access control',
         'User, Activity, and AI Recommendation services with PostgreSQL and MongoDB',
         'Apache Kafka for async activity event streaming to AI service (Google Gemini)',
         'Personalized fitness recommendations powered by generative AI',
+        'Aws support require paid L7i-micro , check demo on yt',
       ],
       tags: ['Spring Boot', 'Keycloak', 'Kafka', 'Docker', 'Gemini API', 'ReactJS', 'PostgreSQL', 'MongoDB'],
     },
     {
       title: 'CodeDoc: Real-Time Collaborative Code Editor',
       github: 'https://github.com/aryaprzz1/CodeDoc',
-      live: '#',
-      youtube: '#',
+      live: 'https://code-doc-indol.vercel.app/',
+      youtube: 'https://code-doc-indol.vercel.app/',
       highlights: [
         'Real-time collaborative code editor using Socket.IO and WebSockets',
         'Multi-user simultaneous editing with file/folder management and live synchronization',
